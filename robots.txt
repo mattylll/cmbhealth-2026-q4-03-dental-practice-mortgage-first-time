@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mattylll.github.io/cmbhealth-2026-q4-03-dental-practice-mortgage-first-time/sitemap.xml
